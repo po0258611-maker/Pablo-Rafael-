@@ -1,0 +1,9 @@
+{
+  "name": "SuperClipe",
+  "description": "Transforme vídeos longos em Reels e TikToks virais com IA em segundos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

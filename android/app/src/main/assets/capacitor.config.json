@@ -1,0 +1,9 @@
+{
+	"appId": "com.superclipe.app",
+	"appName": "SuperClipe",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"server": {
+		"androidScheme": "https"
+	}
+}
